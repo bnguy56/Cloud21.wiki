@@ -1,9 +1,22 @@
 ###
-**Welcome to the Entreprenuerism-Ethics wiki!**
+**Welcome to Cloud 21's wiki!**
 ***
+Cloud 21 is a general "jack of all trades" cloud computing software company based in San Francisco, California.
 
 
 
-![](https://www.northeastern.edu/graduate/blog/wp-content/uploads/2020/06/iStock-1221293664-1.jpg)
+![](https://azurecomcdn.azureedge.net/cvt-29bb5b361a30509ed9e5daf51ad1318c032a10805d9ab60ea21edf9042d6f872/images/page/overview/what-is-cloud-computing/cloud-ill-1.svg)
 
-This page is a work in progress, and will be updated as the project continues throughout the semester.
+The goal of the company is to provide a wide variety of services at a reasonable cost, and to reduce further Electronic waste in the world.
+
+The idea came from a group project that members were working on. The members had thought about different companies specializing in an area of cloud computing. The group thought, what if there was a company, that had services in a majority of the cloud? That thought came into fruition, and Cloud 21 was founded!
+
+The purpose of the company, is to reach a global audience of clients, who are primarily start ups that do not have much capital, and have to budget very tightly. We want to be the affordable solution, that companies can rely on, in order to expand their business and grow. We value open communication and trust between clients and companies. We want to be able to be relied on, and be trustworthy to all of our business partners and clients.
+
+Questions that will drive us to reach this purpose and milestone of our company are:
+
+1. How can we expand our company and reach companies and clients that are in need of our services?
+2. What can we do to reduce our carbon footprint, and to reduce electric waste in the world?
+
+
+ 
