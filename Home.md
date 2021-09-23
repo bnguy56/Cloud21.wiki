@@ -18,5 +18,5 @@ Questions that will drive us to reach this purpose and milestone of our company 
 1. How can we expand our company and reach companies and clients that are in need of our services?
 2. What can we do to reduce our carbon footprint, and to reduce electric waste in the world?
 
-Juan Gabe
+
  
