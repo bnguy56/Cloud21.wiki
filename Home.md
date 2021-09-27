@@ -3,9 +3,13 @@
 ***
 Cloud 21 is a general "jack of all trades" cloud computing software company based in San Francisco, California.
 
+Sustainable cloud infrastructure for the world.
+
 
 
 ![](https://azurecomcdn.azureedge.net/cvt-29bb5b361a30509ed9e5daf51ad1318c032a10805d9ab60ea21edf9042d6f872/images/page/overview/what-is-cloud-computing/cloud-ill-1.svg)
+
+## Long-Term Vision
 
 The goal of the company is to provide a wide variety of services at a reasonable cost, and to reduce further Electronic waste in the world.
 
@@ -18,6 +22,17 @@ Questions that will drive us to reach this purpose and milestone of our company 
 1. How can we expand our company and reach companies and clients that are in need of our services?
 2. What can we do to reduce our carbon footprint, and to reduce electric waste in the world?
 
-**External Opportunities**
+## External Opportunities
 Our company has many things about it that would make it attractive for investors. For one, unlike most cloud computing services, we specifically target start-ups. While some may view this as limiting our user base, it actually allows us to specialize further and get into this niche which companies have options for, but do not focus on. Some companies that could be interested in investing into us are: Blackstone, KKR, and ALPInvest. We believe that Blackstone would be interested in us because of two main reasons. One, they claim on their website to seek investments that are difficult for traditional investors to put money into. Our jack-of-all trades approach fills this requirement. Most cloud companies specialize into one field to restrict themselves. A lot more thought has to be put into how our company is managed and how money should be spent. A second reason is that according to their website, they have invested in cloud technology before, so they would have experience in this field. KKR would be interested in us because when looking for investments, they take on execution risks instead of fundamental technology risks according to their website. Finally, we think that ALPInvest would be interested in us because we believe we would appear positively in the algorithm that their website claims to use to make investments. This is because we are in a fast growing industry and focusing on a niche market that few others if any have specialized in.
+
+## Cultural Policy
+Cloud 21 is a company that can be trustworthy, and free of misconduct. There are many companies that have made it an integral part of their beliefs, to try and deceive their clients and customers. We strive to be better, and a respectable company for the world. That being said, our policy here is an open door policy, where there is no chain of command, and everyone is free to voice their opinions, regardless of position.
+
+Cloud 21 wishes to foster talents within. The ideal company for us, is a company where our employees grow from within, and given the resources to strive and excel in their respective department. We want to hire employees that don't necessarily have the perfect resume, or the perfect portfolio. Instead, we want to hire someone who is driven, and is motivated to grow within the company. This employee should have the qualifications to understand our day to day operations, and also have the aptitude to think long term. We want our employees to feel like they belong to a family. To be able to contribute ideas, and not have to go through politics to get their ideas heard.
  
+In summary, our Company Culture is:
+
+1. Open Door Policy
+2. Determination
+3. Passion
+4. A family, not company
