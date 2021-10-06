@@ -41,6 +41,17 @@ In summary, our Company Culture is:
 4. A family, not company
 
 # Ethics Policy
+## Our Core Principles
+We have many ethical principles within our company, here are some we felt are the most important to know:
+1.We will be transparent in how we run our business: This means that we will notify our users about how and with whom we do business. We want our customers to feel confident in knowing that their cloud company is not supporting any nefarious people or businesses. We will also allow people to view how the business is being run in day to day operations. Our customers will be pleased to see that we treat our employees like people and avoid things like crunch by setting clear, well paced goals that allow us to work the best we can.
+
+2.We will not misuse our customer’s data. Privacy of our customer’s data is at the forefront of our thoughts. We do not want customers to worry that the data they are keeping on our platform is being sold to third parties or being used by us in other ways. We also want our customers to know that their data will be securely stored on our platform. We will encrypt our users data and make it difficult for hackers and malicious users to access the data.
+
+3.We will have in-depth background checks on our employees so that we can prevent internal attacks on our data and our customers. This is vital because according to Nir Khestri around 40% of the attacks on companies like ours are internal. As stated previously, the privacy and security of our customers is very important to us.
+
+4.We listen to our customer’s feedback. Our customer’s ideas on how to improve our service is vital in making our service as user friendly as possible. We want our customers to know that they are heard, and that they can have a voice in how the service they use everyday is being improved and updated.
+
+5.We listen to our employees. In many tech companies you will hear about how some people, usually women, can be victims of harassment around the workplace, and how their voices are ignored for a variety of reasons. This will not happen here, no one employee is too big or important to follow the standards we have and follow at our workplace. As long as someone is working with us, they can feel comfortable knowing that if there is ever an issue, they can speak with us about it.
 
 ## Board
 
