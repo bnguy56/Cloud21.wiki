@@ -40,7 +40,9 @@ In summary, our Company Culture is:
 3. Passion
 4. A family, not company
 
-## Ethics Policy
+# Ethics Policy
+
+## Board
 
 We chose these three people that we want on our board:
 1. Justin Kan
