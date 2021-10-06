@@ -43,6 +43,7 @@ In summary, our Company Culture is:
 # Ethics Policy
 ## Our Core Principles
 We have many ethical principles within our company, here are some we felt are the most important to know:
+
 1.We will be transparent in how we run our business: This means that we will notify our users about how and with whom we do business. We want our customers to feel confident in knowing that their cloud company is not supporting any nefarious people or businesses. We will also allow people to view how the business is being run in day to day operations. Our customers will be pleased to see that we treat our employees like people and avoid things like crunch by setting clear, well paced goals that allow us to work the best we can.
 
 2.We will not misuse our customer’s data. Privacy of our customer’s data is at the forefront of our thoughts. We do not want customers to worry that the data they are keeping on our platform is being sold to third parties or being used by us in other ways. We also want our customers to know that their data will be securely stored on our platform. We will encrypt our users data and make it difficult for hackers and malicious users to access the data.
