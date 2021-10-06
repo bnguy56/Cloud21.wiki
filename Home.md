@@ -39,3 +39,18 @@ In summary, our Company Culture is:
 2. Determination
 3. Passion
 4. A family, not company
+
+## Ethics Policy
+
+We chose these three people that we want on our board:
+1. Justin Kan
+2. Steve Wozniak
+3. Ray Ozzie
+
+The reason we wanted these specific people, because we believe they are different enough from each other, but also has their own specialty regarding fields of technology. 
+
+Justin Kan is an American entrepreneur and investor. He is known for co-founding Justin.tv, which was later known to be Twitch.tv. We chose Justin because out of the 3, he is more attuned to modern technology, and understands the growing internet, and how quick it can change. I believe he will be adaptable and a vital member to our board.
+
+Steve Wozniak is an American computer programmer. He is known for co-founding Apple Inc, notably being one of the first pioneers of personal computers. The reason we wanted Steve Wozniak on our board, is not because of his accomplishments, but because what he stands for. Wozniak could have stayed on Apple, and become one of the richest people on the planet, but instead he realized he had more money than he could ever spend in his lifetime. He chose to go into Philanthropy, helping others who need it, and focusing his efforts on the education system.
+
+Dave Cutler is an American software engineer. He is known for his work on operating systems and notably being the lead developer for Microsoft Windows Azure. We wanted Dave to be on our board, because he will be the lead architect behind Cloud21. His experiences at Microsoft, and developing Azure will be valuable to the company, because he will be able to answer the questions we have for him. Questions such as, "how do we create a sustainable cloud infrastructure?" and other ethics related cloud questions.
