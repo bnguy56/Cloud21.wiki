@@ -31,11 +31,17 @@ Our company has many things about it that would make it attractive for investors
 **Brian Nguyen:** Brian Nguyen is co-founder and CEO of Cloud 21. He received his bachelors in Computer Science from California State University East Bay. Brian Nguyen had a vision of starting a company that startups can use as an affordable service to help their companies grow. With the help of his college group members in a computer ethics course at California State University East Bay, they created Cloud 21. Brian Nguyen is dedicated to expanding Cloud 21 to startups all over the world. He wants the company to become a reputable service provider that anyone can rely on.
 ***
 
+![](https://cdn.discordapp.com/attachments/871560747241574430/895801782570209310/Badge2.jpg)
+
 **Juan Gabriel Gomez - Morales:** Juan Gabriel Gomez - Morales, also known as Gabe, is co-founder and COO of Cloud 21. Gabe received his bachelors in Computer Science from California State University East Bay. After founding Cloud 21 along with his college group members Gabe took the position of COO of Cloud 21. His primary responsibility is to oversee the operations of the company and make sure everything is running smoothly. His excellence in managing the company operations is a key reason Cloud 21 is as successful as it is today. Without him, Cloud 21 would have never been as successful as it is.
 ***
 
+![](https://cdn.discordapp.com/attachments/871560747241574430/895803112810491954/Badge3.jpeg)
+
 **Manny Zaragoza:** Manny Zaragoza is co-founder and CFO of Cloud 21. Manny Zaragoza received his bachelors in Computer Science from California State University East Bay. Manny Zaragoza was appointed CFO after him and his group members founded Cloud 21. Manny Zaragoza’s primary responsibility is to oversee anything related to finances for the company. These responsibilities include financial planning, record keeping, reporting financial data, and managing the company’s financial risks. Thanks to Manny Zaragoza’s exceptional work, leadership, and extensive knowledge of finances Cloud 21 was able to to become as big as it is today.
 ***
+
+![](https://cdn.discordapp.com/attachments/871560747241574430/895803580576047174/Badge4.jpg)
 
 **Mateen Yaqubi:** Mateen Yaqubi is co-found and Ethics Director of Cloud 21. Mateen Yaqubi  received his bachelors in Computer Science from California State University East Bay. After Cloud 21 was founded alongside his college group, he was appointed Ethics Director of the company. Mateen Yaqubi’s responsibilities include upholding the morals and values of the company. These morals and values include providing a safe and affordable service to everyone in need. Building trust with clients, other companies, and stakeholders. Mateen Yaqubi also does everything in his power to provide a safe work environment for all employees to ensure Cloud 21 can be known as a safe, reputable company.
 
