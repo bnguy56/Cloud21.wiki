@@ -28,7 +28,7 @@ Our company has many things about it that would make it attractive for investors
 ## Team Members
 ![](https://cdn.discordapp.com/attachments/871560747241574430/896228437780480000/Badge.jpg)
 
-**Brian Nguyen:** Brian Nguyen is co-founder and CEO of Cloud 21. He received his bachelors in Computer Science from California State University East Bay. Brian Nguyen had a vision of starting a company that startups can use as an affordable service to help their companies grow. With the help of his college group members in a computer ethics course at California State University East Bay, they created Cloud 21. Brian Nguyen is dedicated to expanding Cloud 21 to startups all over the world. He wants the company to become a reputable service provider that anyone can rely on.
+**Bryan Nguyen:** Bryan Nguyen is co-founder and CEO of Cloud 21. He received his bachelors in Computer Science from California State University East Bay. Bryan Nguyen had a vision of starting a company that startups can use as an affordable service to help their companies grow. With the help of his college group members in a computer ethics course at California State University East Bay, they created Cloud 21. Bryan Nguyen is dedicated to expanding Cloud 21 to startups all over the world. He wants the company to become a reputable service provider that anyone can rely on.
 ***
 
 ![](https://cdn.discordapp.com/attachments/871560747241574430/896228440464851026/Badge2.jpg)
