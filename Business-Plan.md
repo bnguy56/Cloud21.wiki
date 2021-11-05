@@ -21,8 +21,11 @@ Our company has many things about it that would make it attractive for investors
 Information gotten from:
 
 https://www.alpinvest.com/about-us/investment-excellence
+
 https://www.kkr.com/businesses/private-equity/kkr-portfolio
+
 https://www.tpg.com/platforms/tpgcapital
+
 https://www.tpg.com/portfolio?field_title_search=&field_industries_target_id=8&field_platforms_target_id=All&field_region_target_id=All&sort_by=title&sort_order=ASC&page=1
 
 ## Team Members
