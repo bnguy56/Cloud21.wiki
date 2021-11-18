@@ -47,3 +47,30 @@ https://www.tpg.com/portfolio?field_title_search=&field_industries_target_id=8&f
 ![](https://cdn.discordapp.com/attachments/871560747241574430/896228446055845958/Badge4.jpg)
 
 **Mateen Yaqubi:** Mateen Yaqubi is co-found and Ethics Director of Cloud 21. Mateen Yaqubi  received his bachelors in Computer Science from California State University East Bay. After Cloud 21 was founded alongside his college group, he was appointed Ethics Director of the company. Mateen Yaqubi’s responsibilities include upholding the morals and values of the company. These morals and values include providing a safe and affordable service to everyone in need. Building trust with clients, other companies, and stakeholders. Mateen Yaqubi also does everything in his power to provide a safe work environment for all employees to ensure Cloud 21 can be known as a safe, reputable company.
+
+## Strategy
+
+Cloud server migration is a procedure of moving information and data to the distributed cloud computing infrastructure. The procedure is currently rapidly changing our lives and its impact on everyday life. It also offers businesses with many services like business continuity, reliability, flexibility, work from everywhere, and scalability. As of 2019, 77% of organizations have one or some parts of their systems in the cloud. These organizations invested $3.5 million on average on platforms, services, and cloud apps in the year 2019. A lot of big major cloud companies like Microsoft, Google, and Amazon are investing a lot of money yearly on security challenges in order to make a long term place in the market. Another reason why cloud server migration is a good procedure is that cloud computing is a highly demanded technology due to its scalability and reliability, a model that's considered highly available for organizations. What makes cloud server migration so great is that it is a cost effective solution when compared to on premise costs like employees, software, hardware, depreciation costs and downtime. The procedure is also more environmentally friendly when compared to an on premise system. It also saves energy and provides the cloud green features like reducing the number of physical materials from being consumed. Cloud server migration is considered very important when it comes to doing a proactive approach in getting maximum uptime like backup and recovery time in a continuity strategy for business. Since many businesses cannot afford downtime just to keep tracking and upgrading softwares and systems. Data is vital for any organization and the cloud companies must consider the facts of integrity and reliability of critical information which is considered essential in order to be competitive in today’s landscape. The vendors must ensure that their infrastructure is secure and that their client’s data and applications are protected. Cloud service providers have a high level security that verifies data protection by using encryption mechanisms.   
+
+OKR 1:
+Improve product affordability   
+Key results: 
+Lowering cloud services price plans by 50% to be more affordable than amazon cloud prices
+Reducing energy usage by 30% since average consumed energy is 205 terawatt-hours from global data centers
+First monthly charge is 50% off for startups  
+OKR 2:
+Expand our company's services to businesses that are in need of cloud services 
+Key results:
+Expanding physically to big tech area like Austin, silicon valley, and Seattle
+Introducing new applications to customers and partners
+Start collaborations with startups 
+
+  
+OKR 3: 
+Improve the quality of software infrastructure 
+Key results:
+Increase frequency of cloud backup 2 times a week
+Maintenance services to be increased for server operating system from 2 to 4 per quarter
+Decrease the downtime chance by 50% since many companies and organizations cannot afford this
+
+What makes our company different from other companies is that we are providing a service that is affordable for startups to use and we offer benefits to startups like they have to pay half of their bill for the first month. Another thing that makes our company different is that we are much cheaper than the amazon s3 cloud service which is one of the cheapest services on the market. We are also determined to make sure that our service is reliable, affordable and that it reduces carbon footprint as much as possible. We are also looking to expand so that startups may take advantage of the benefits that are ready to be taken advantage of. Our goals allow even startups to take advantage of our cloud services so that they may use it for their businesses and grow.
