@@ -17,7 +17,7 @@ We have many ethical principles within our company, here are some we felt are th
 We chose these three people that we want on our board:
 1. Justin Kan
 2. Steve Wozniak
-3. Ray Ozzie
+3. Dave Cutler
 
 The reason we wanted these specific people, because we believe they are different enough from each other, but also has their own specialty regarding fields of technology. 
 
